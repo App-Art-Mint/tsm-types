@@ -3,4 +3,5 @@ export type RouteProps = {
 	title: string;
 	href: string;
 	items?: RouteProps[];
+	hideNavLink?: boolean;
 };
